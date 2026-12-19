@@ -1,33 +1,34 @@
-# Progi zamówień publicznych, UE (BK2021) i najczęstsze kody CPV (2026–2027)
+# Jak ustalić tryb zakupu usług IT w projekcie UE
 
-Zestawienie aktualnych progów prawnych oraz kodów CPV dla zamówień na oprogramowanie, strony WWW, spacery 360°, archiwa cyfrowe, audyty WCAG oraz szkolenia AI.
+Wersja z 19 grudnia 2026 r. Sprawdź dokumentację konkretnej umowy o dofinansowanie i aktualne wytyczne. Progi dotyczą różnych procedur. Nie przenoś ich na inne programy, w szczególności na Fundusze EOG czy konkursy NIW.
 
-## Aktualne progi prawne (2026–2027)
+## Zasada konkurencyjności
 
-| Obszar | Aktualny próg / termin | Podstawa i uwagi praktyczne |
-|---|---|---|
-| **Ustawa PZP (zamawiający publiczni)** | **170 000 zł netto** (od 1.01.2026 r.) | Ustawa z 25 lipca 2025 r. (**Dz.U. 2025 poz. 1173**; wcześniej 130 000 zł netto). Poniżej progu obowiązuje regulamin wewnętrzny oraz zasady umowy dotacyjnej. |
-| **Zasada konkurencyjności UE (BK2021)** | **powyżej 80 000 zł netto** (od 25.03.2025 r.) | Znowelizowane *Wytyczne kwalifikowalności 2021–2027*. Komunikacja wyłącznie przez BK2021. Minimalne terminy: **7 dni** (dostawy/usługi), **14 dni** (roboty budowlane), **30 dni** (progi unijne). |
-| **Ważność szacowania wartości (art. 36 PZP)** | **3 miesiące** (dostawy i usługi) | Szacowanie przed złożeniem wniosku grantowego nie zwalnia z przeprowadzenia właściwego postępowania w realizacji projektu. |
-| **Zakaz konfliktu interesów** | **bezwzględny** (powiązania osobowe i kapitałowe) | Sekcja 3.2.2 Wytycznych UE — jedna z najczęstszych podstaw 100% korekt finansowych. |
-| **AI Act — art. 4 (kompetencje AI)** | obowiązuje od **2.02.2025 r.** (nowelizacja **27.07.2026 r.**) | Rozporządzenie (UE) 2024/1689 + Digital Omnibus on AI (UE) 2026/1744: obowiązek podejmowania udokumentowanych środków wspierających rozwój kompetencji AI zespołu (szkolenia, polityka AI). |
-| **AI Act — art. 50 (przejrzystość AI)** | obowiązuje od **2.08.2026 r.** | Obowiązek jasnego informowania użytkownika o interakcji z systemem AI (chatboty, asystenci RAG, narratorzy) oraz oznaczania treści generowanych przez AI. |
-| **Zwolnienie z VAT szkoleń zawodowych** | **≥70% ze środków publicznych** | Art. 43 ust. 1 pkt 29 lit. c ustawy o VAT — zwolnienie przedmiotowe, niezależne od obrotu wykonawcy. |
+Jeżeli projekt FEnIKS lub regionalny podlega wytycznym, sprawdź ich wersję właściwą dla postępowania. Poniższe reguły wynikają z podrozdziału 3.2 wersji obowiązującej od 25 maja 2026 r.
 
-## Najczęstsze kody CPV dla IT, WCAG i szkoleń AI
+- Zamawiający w rozumieniu Prawa zamówień publicznych (Pzp) najpierw szacuje wartość według ustawy. Zamówienia udzielane na podstawie Pzp są wyłączone z tej zasady konkurencyjności.
+- Przy wartości do 80 000 zł netto włącznie wytyczne wyłączają zasadę konkurencyjności. Nadal sprawdź wymogi umowy o dofinansowanie i regulaminu zakupów.
+- Powyżej 80 000 zł netto przejrzyj pozostałe wyłączenia z sekcji 3.2.1. Jeżeli zasada ma zastosowanie, komunikacja, w tym publikacja zapytania i składanie ofert, odbywa się co do zasady przez BK2021. Wyjątki opisuje sekcja 3.2.3.
 
-| Kod CPV | Opis przedmiotu zamówienia |
-|---|---|
-| `72212000-4` | Usługi programowania oprogramowania aplikacyjnego (PWA, aplikacje mobilne, portale, archiwa, RAG) |
-| `72212190-7` | Usługi opracowywania oprogramowania edukacyjnego (platformy LMS / e-learning) |
-| `72413000-8` | Usługi w zakresie projektowania stron WWW (strony instytucji, BIP, spacery webowe) |
-| `72400000-4` | Usługi internetowe (wdrożenie, utrzymanie, konfiguracja) |
-| `72254000-0` | Testowanie oprogramowania (audyt i raport dostępności WCAG 2.1 / 2.2 AA) |
-| `72262000-9` | Usługi rozbudowy oprogramowania |
-| `72310000-1` | Usługi przetwarzania danych (digitalizacja, metadane, migracja zasobów) |
-| `79961000-8` | Usługi fotograficzne (sesje panoram 360° HDR) |
-| `80533100-0` | Usługi szkolenia komputerowego (praktyczne warsztaty AI i kompetencji cyfrowych) |
-| `80500000-9` | Usługi szkoleniowe |
+## Jak policzyć wartość zamówienia
 
----
-Pełny poradnik o progach 80 tys. / 170 tys. zł netto: [tech4good.pl/pl/poradniki/rozeznanie-rynku-it-feniks-programy-regionalne-80-tys](https://www.tech4good.pl/pl/poradniki/rozeznanie-rynku-it-feniks-programy-regionalne-80-tys)
+Załóżmy, że portal kosztuje 65 000 zł netto, a integracja z rejestrem 18 000 zł netto. Jeżeli usługi tworzą funkcjonalną całość, można je zamówić w tym samym czasie i może je wykonać jeden wykonawca, łączna wartość wynosi 83 000 zł netto. W tym przykładzie przekracza próg także przy dwóch pozycjach w budżecie.
+
+## Co zachować
+
+Zapisz datę i metodę szacowania, wspólny zakres wysłany do wykonawców, źródła cen, różnice między ofertami, sposób liczenia wartości netto, podstawę wybranego trybu oraz ewentualnego wyłączenia.
+
+## Przykładowe kody CPV
+
+Dobierz kod do głównego przedmiotu konkretnego zamówienia. Sprawdź też potrzebę kodów dodatkowych.
+
+- 72212000-4 · programowanie oprogramowania aplikacyjnego
+- 72413000-8 · projektowanie stron WWW
+- 72254000-0 · testowanie oprogramowania
+- 80533100-0 · szkolenia komputerowe
+
+## Źródła
+
+- [Ministerstwo Funduszy i Polityki Regionalnej – wersje wytycznych kwalifikowalności](<https://funduszeeuropejskie.gov.pl/dokumenty/wytyczne-dotyczace-kwalifikowalnosci-wydatkow-2021-2027/>)
+- [Wytyczne z 19 maja 2026 r. – podrozdział 3.2, sekcje 3.2.1–3.2.3 (PDF)](<https://funduszeeuropejskie.gov.pl/wp-content/uploads/2026/05/Wytyczne-dotyczace-kwalifikowalnosci-wydatkow-na-lata-2021-2027.pdf>)
+- [Baza Konkurencyjności BK2021 – ogłoszenia i składanie ofert](<https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl>)

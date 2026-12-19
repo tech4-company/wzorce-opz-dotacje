@@ -1,62 +1,60 @@
-# Gotowy wzór OPZ do rozeznania rynku — Program Kultura EOG (spacer 360°, 3D, aplikacja z WCAG)
+# Wzór OPZ dla wirtualnego zwiedzania · Kultura EOG – Działanie 1
 
-> **Aktualizacja:** 2026-12-17 | **Pełny poradnik i widełki:** [Program Kultura EOG 2021–2028](https://www.tech4good.pl/pl/poradniki/program-kultura-eog-wirtualny-spacer-opz-wycena) | **Licencja:** CC BY 4.0
+Tech4Good · 19 grudnia 2026 · [Poradnik](https://www.tech4good.pl/pl/poradniki/program-kultura-eog-wirtualny-spacer-opz-wycena) · [CC BY 4.0](../LICENSE)
 
-Skopiuj poniższy szablon, uzupełnij pola w nawiasach kwadratowych i prześlij do wykonawców w celu szacowania wartości zamówienia. Możesz wysłać go bezpośrednio na biuro@tech4good.pl — odeślemy wycenę punkt po punkcie w 24–48 h.
+Zacznij od planu pomieszczeń dostępnych dla zwiedzających. W punkcie 5.11 wniosku opisz, jak użytkownik przejdzie tę trasę online i co pozna po drodze. Ten sam plan przekaż wykonawcom, żeby w załączniku 9.4 porównać ceny za taki sam zakres prac.
 
-## Wzór OPZ (gotowy do skopiowania)
+Uzupełnij opis przedmiotu zamówienia (OPZ) o trasę i zakres praw. Warunki odbioru to propozycja zamawiającego. Przed wysłaniem uzgodnij je z zespołem.
+
+## Tekst do skopiowania
 
 ```text
-OPIS PRZEDMIOTU ZAMÓWIENIA (ROZEZNANIE RYNKU / SZACOWANIE WARTOŚCI)
-Projekt planowany do finansowania w ramach Programu Kultura (Fundusze EOG i Norweskie 2021–2028, Działanie [1 / 2])
-Zamawiający: [Nazwa instytucji kultury / JST / NGO]
+Zamawiający [nazwa]
+Osoba do kontaktu [imię i adres e-mail]
+Prosimy o szacunkową wycenę do [data].
 
-1. Przedmiot zamówienia:
-Zaprojektowanie, wykonanie, przetestowanie i wdrożenie rozwiązania cyfrowego prezentującego dziedzictwo [nazwa obiektu / kolekcji / miejscowości], obejmującego:
-a) wirtualny spacer 360° HDR złożony z [np. 25] panoram (wnętrza i otoczenie), z interaktywnymi punktami wiedzy, archiwalnymi fotografiami, nagraniami audio (audiodeskrypcja i lektor) oraz mapą obiektu,
-b) [opcjonalnie] digitalizację 3D [np. 20] wybranych eksponatów i ich publikację w przeglądarce internetowej bez konieczności instalacji dodatkowych wtyczek,
-c) [opcjonalnie] aplikację webową (PWA) / mobilną (Android, iOS) do zwiedzania w [2/3] wersjach językowych (PL, EN, [NO]),
-d) panel administracyjny (CMS) umożliwiający samodzielną edycję treści, dodawanie punktów, opisów i multimediów przez zespół Zamawiającego.
+Prosimy o oszacowanie kosztu wirtualnego zwiedzania [obiekt, adres] według załączonego scenariusza [lista przestrzeni i przebieg trasy]. Termin uruchomienia [data].
 
-2. Wymagania technologiczne, licencyjne, RODO i prawa autorskie:
-a) Rozwiązanie musi być oparte na otwartych technologiach (open source) bez jakichkolwiek płatnych licencji zamkniętych i ukrytych opłat abonamentowych za silnik aplikacji lub przeglądarkę 360°/3D w okresie trwałości projektu.
-b) Wykonawca przekaże Zamawiającemu kompletny kod źródłowy, pliki źródłowe panoram i modeli 3D, dokumentację techniczną i wdrożeniową oraz przeniesie autorskie prawa majątkowe wraz z prawem do wykonywania praw zależnych (bez ograniczeń czasowych i terytorialnych) na polach eksploatacji określonych w umowie, obejmujących co najmniej pola z art. 50 oraz art. 74 ust. 4 ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (trwałe lub czasowe zwielokrotnianie, tłumaczenie, przystosowywanie, zmiana układu, rozpowszechnianie kodu i interfejsu) — najpóźniej w dniu odbioru końcowego.
-c) Rozwiązanie musi umożliwiać uruchomienie na infrastrukturze wskazanej przez Zamawiającego lub na niezależnym hostingu na terenie EOG zgodnym z RODO; w zakresie przetwarzania danych osobowych (formularze, konta, utrzymanie) strony zawrą umowę powierzenia przetwarzania danych zgodnie z art. 28 RODO.
+Zakres podstawowy
+1. Wykonanie i obróbka [10] panoram podczas [1] dnia zdjęciowego z dojazdem. Zamawiający zapewnia dostęp do obiektu i przekazuje [opisy, zdjęcia detali, zgody].
+2. Uruchomienie w przeglądarce telefonu i komputera trasy z nawigacją między salami, powiększaniem detali, odpowiednikiem tekstowym i panelem edycji opisów.
+3. Odbiór obejmuje przejście całej trasy klawiaturą i z czytnikiem ekranu, zmianę opisu przez redaktora oraz przekazanie dokumentacji i wyników testów [standard dostępności, np. WCAG 2.2 AA, lista urządzeń i przeglądarek].
+4. Prosimy wskazać przekazywane pliki, prawa do publikacji i zmian, warunki przeniesienia na inny serwer i licencje podmiotów trzecich.
 
-3. Wymagania dostępności cyfrowej (WCAG):
-a) Całość rozwiązania (strona, spacer 360°, odtwarzacze, panel i aplikacja) musi spełniać wymagania ustawy z dnia 4 kwietnia 2019 r. o dostępności cyfrowej (a dla NGO także wymogi regulaminu naboru i art. 4 ust. 3 ustawy z 19 lipca 2019 r.) oraz standardu WCAG 2.1 na poziomie AA (zalecana rozszerzona zgodność z WCAG 2.2 AA).
-b) Dla spaceru 360° i modeli 3D wymagane jest zapewnienie pełnej tekstowej ścieżki alternatywnej, opisów alternatywnych, transkrypcji nagrań, napisów rozszerzonych, obsługi wyłącznie klawiaturą oraz właściwego kontrastu.
-c) Odbiór wymaga przeprowadzenia testów automatycznych oraz manualnych z użyciem czytników ekranu (NVDA, VoiceOver, TalkBack) i dostarczenia pisemnego raportu dostępności cyfrowej wraz ze wzorem Deklaracji Dostępności.
-
-4. Odbiór, gwarancja (SLA), szkolenie i utrzymanie:
-a) Odbiór następuje na podstawie protokołu odbioru końcowego bez zastrzeżeń po pozytywnych testach akceptacyjnych (UAT) oraz dostarczeniu raportu WCAG.
-b) Wykonawca zapewni minimum 24-miesięczną gwarancję na bezawaryjne działanie rozwiązania od daty odbioru końcowego, z czasami usunięcia błędów (SLA): błędy krytyczne do [np. 24–48 h], błędy pozostałe do [np. 5 dni roboczych].
-c) Wykonawca przeprowadzi szkolenie online/stacjonarne dla [np. 4] pracowników Zamawiającego z obsługi CMS i dodawania dostępnych treści oraz dostarczy instrukcję użytkownika.
-d) W wycenie należy wyraźnie rozbić koszty na dwie osobne części:
-   - Część A: jednorazowy koszt zaprojektowania, wykonania, testów WCAG, szkolenia i wdrożenia (z rozbiciem na warianty: web/PWA vs aplikacja natywna iOS/Android),
-   - Część B: szacunkowy roczny koszt utrzymania technicznego, hostingu i aktualizacji po okresie gwarancji / w okresie trwałości projektu.
-
-5. Informacja o wycenie i zasadach wyboru:
-Niniejsze zapytanie służy wyłącznie rozeznaniu rynku i szacowaniu wartości zamówienia na potrzeby wniosku o dofinansowanie (m.in. Załącznik nr 9.4 „Analiza rynku”) — nie stanowi oferty w rozumieniu KC ani nie zwalnia z przeprowadzenia właściwego postępowania konkurencyjnego (z zachowaniem zakazu powiązań osobowych i kapitałowych) na etapie realizacji. Prosimy o podanie cen netto i brutto (ze wskazaniem stawki VAT lub podstawy zwolnienia) oraz szacowanego czasu realizacji do dnia [DD.MM.RRRR] na adres [e-mail Zamawiającego].
+Prosimy o ceny jednostkowe i łączne netto, VAT i brutto, termin realizacji i ważności wyceny. Oddzielnie prosimy wycenić rok hostingu, kopii, aktualizacji i wsparcia oraz ewentualne opcje [punkty informacyjne, skany, tłumaczenia].
 ```
 
-## Orientacyjne widełki rynkowe (2026–2027)
+**Masz gotowe zdjęcia?** Zastąp punkt 1 prośbą o sprawdzenie parametrów plików, wycenę obróbki i połączenia panoram w trasę. Dołącz próbkę i podaj zakres praw do publikacji. W kalkulatorze wybierz „Mam gotowe panoramy”.
 
-| Zakres / moduł | Orientacyjne widełki | Uwagi techniczne i formalne |
-|---|---|---|
-| Wirtualny spacer 360° HDR (15–35 panoram) z mapą, opisami, audio i panelem CMS | 18 000 – 45 000 zł | Otwarty silnik webowy (0 zł licencji), pełne WCAG 2.1 AA z tekstową ścieżką alternatywną i transkrypcjami, wersja PL/EN/NO. |
-| Skanowanie 3D zabytków i eksponatów (fotogrametria / skaner 3D, 15–50 obiektów) + przeglądarka WebGL | 22 000 – 65 000 zł | Koszt zależy od gabarytu i złożoności obiektów; zawiera pliki archiwalne (OBJ/GLTF) i publikację online. |
-| Aplikacja mobilna (iOS/Android) lub PWA do zwiedzania z audioprzewodnikiem i grą terenową | 35 000 – 95 000 zł | Wersja web/PWA jest tańsza i prostsza w utrzymaniu w 5-letnim okresie trwałości niż natywne aplikacje w sklepach. |
-| Cyfrowe archiwum dziedzictwa z kolekcjami, osią czasu, mapą i wyszukiwarką | 30 000 – 80 000 zł | Własny panel redakcyjny bez abonamentów licencyjnych, obsługa metadanych, zdjęć, audio, wideo i modeli 3D. |
-| Audyt dostępności cyfrowej WCAG 2.1/2.2 AA (testy NVDA, VoiceOver, TalkBack) + raport i deklaracja | 4 500 – 12 000 zł | W projektach Tech4Good testy i raport dostępności mogą być ujęte bezpośrednio w cenie wdrożenia. |
-| Utrzymanie techniczne, hosting, kopie zapasowe i aktualizacje bezpieczeństwa (rocznie) | 3 600 – 12 000 zł / rok | Pozycja zawsze oddzielona od kosztu wdrożenia — kluczowa dla wykazania trwałości projektu po rozliczeniu grantu. |
+## Jak wypełnić analizę rynku z załącznika 9.4?
 
-## Oficjalne źródła programu
+Lista załączników wymaga analiz dla kosztów poza kosztorysem inwestorskim i wyceną prac konserwatorskich lub restauratorskich, z wyjątkiem kosztów pośrednich. Dla wynagrodzeń jest osobny wzór 9.5. Dla usługi wykonania spaceru sprawdź przypisy do 9.4 oraz odpowiedź 22 w FAQ.
 
-- [Program Kultura (IV edycja Funduszy EOG i Norweskich 2021–2028) — oficjalna strona programu](https://eeagrants.org/pl/poland/programmes/culture)
-- [Ogłoszenia i nabory Programu Kultura EOG 2021–2028 — oficjalny wykaz](https://eeagrants.org/pl/poland/programmes/culture/calls)
-- [Ministerstwo Kultury i Dziedzictwa Narodowego — informacje o naborach](https://www.gov.pl/web/kultura)
-- [Dostępność cyfrowa (ustawa z 4 kwietnia 2019 r. i WCAG 2.1) — Gov.pl](https://www.gov.pl/web/dostepnosc-cyfrowa)
+- Przy szacowaniu na podstawie ofert wskaż minimum trzy oferty. Podaj nazwy oferentów, daty otrzymania ofert, kwoty netto i brutto oraz VAT. Pod tabelą opisz zakres zapytania oraz sposób wyliczenia kwoty. Trzy warianty od jednej firmy nie pokazują cen różnych wykonawców.
+- Jeśli charakter kosztu uniemożliwia uzyskanie trzech ofert, uzasadnij to pod tabelą. Przy analizie własnej wyjaśnij, dlaczego charakter kosztu uzasadnia tę metodę, i pokaż obliczenia oraz dane potwierdzające aktualne ceny rynkowe.
+- Rozpisz elementy usługi i uzgodnij sumę z tabelą kosztów projektu. Każdą analizę zapisz w osobnym pliku, a komplet spakuj do jednego archiwum ZIP.
 
----
-Potrzebujesz bezpłatnej wyceny szacunkowej (rozeznanie rynku) punkt po punkcie do tego OPZ? Prześlij plik lub założenia na **biuro@tech4good.pl** lub przez formularz [tech4good.pl/pl/uslugi/wycena-it-do-dotacji](https://www.tech4good.pl/pl/uslugi/wycena-it-do-dotacji#wycena-opz) (odpowiedź w 24–48 h).
+## Przykład kalkulacji Tech4Good
+
+Kwoty dotyczą wyłącznie poniższych założeń. Poproś o aktualne stawki i sposób rozliczenia VAT. Sprawdź odrębnie, z jakich środków możesz pokryć wydatek.
+
+**Wdrożenie spaceru 360° według kalkulatora Tech4Good · 50 700–77 500 zł**
+
+Platforma z panelem edycji i trasą tekstową, 10 panoram, 1 dzień sesji zdjęciowej. Bez dodatkowych punktów informacyjnych, skanów 3D i dodatkowych wersji językowych.
+
+**Utrzymanie po wdrożeniu · 4 800–7 200 zł/rok**
+
+Hosting, kopie zapasowe, aktualizacje i wsparcie. W budżecie instytucji uwzględnij też odnowienie domeny i ewentualnych licencji zewnętrznych.
+
+## Dokumenty i materiały pomocnicze
+
+- [MKiDN – nabór w Działaniu 1 i komplet dokumentacji](<https://eeagrants.org/pl/poland/programmes/culture/calls/open-call-proposals-outcome-1-cultural-heritage-revitalised-and-sustainably-managed-strong-local-involvement>)
+- [Ogłoszenie o naborze – uprawnieni wnioskodawcy i finansowanie (DOCX)](<https://eeagrants.org/pl/downloads/media/file/65085/Ogloszenie_o_naborze_2.docx>)
+- [Podręcznik wnioskodawcy – pkt 5.11, s. 69–72 (PDF)](<https://eeagrants.org/pl/downloads/media/file/65108/Zalacznik_nr_10_Podrecznik_Wnioskodawcy_2.pdf>)
+- [Załącznik 2 – lista załączników i sposób przygotowania analiz (DOCX)](<https://eeagrants.org/pl/downloads/media/file/65087/Zalacznik_nr_2_Lista_zalacznikow_2.docx>)
+- [Załącznik 9.4 – analiza rynku z przypisami (DOCX)](<https://eeagrants.org/pl/downloads/media/file/65097/Zalacznik_nr_9.4_Analiza_rynku.docx>)
+- [FAQ po szkoleniu – pytanie 22 o szacowanie kosztów (PDF)](<https://eeagrants.org/sites/default/files/group/16/2026-10/faq-pytania-ze-szkolenia-dzialanie_1.pdf>)
+- [Kalkulator Tech4Good – przelicz spacer z 10 panoramami](<https://kalkulator.tech4good.pl/#project=tour&years=1&views=10&days=1&points=0&scan=0&langs=0>)
+- [Tech4Good – mapa i spacer „Familoki Rybnika”](<https://www.tech4good.pl/pl/realizacje/familoki-rybnika>)
+
+[Poproś Tech4Good o wycenę tego zakresu](https://www.tech4good.pl/pl/poradniki/program-kultura-eog-wirtualny-spacer-opz-wycena#wycena-opz). Warianty od jednego wykonawcy nie zastępują ofert różnych firm.
